@@ -1,0 +1,144 @@
+{
+  "candidate_id": "87cf4648-b02b-59d7-bd4b-88d7bd46d557",
+  "full_name": "Ritesh Kumaran",
+  "emails": [
+    "riteshkumaran.dev@gmail.com"
+  ],
+  "phones": [
+    "+916383458849"
+  ],
+  "location": {
+    "city": "Chennai",
+    "region": null,
+    "country": "IN"
+  },
+  "links": {
+    "linkedin": "https://linkedin.com/in/riteshkumaran",
+    "github": "https://github.com/RiteshKumaran",
+    "portfolio": "https://riteshkumaran.dev",
+    "other": []
+  },
+  "headline": "Software Engineer at Acme Corp",
+  "years_experience": 2.0,
+  "skills": [
+    {
+      "name": "React",
+      "confidence": 0.85,
+      "sources": [
+        "csv"
+      ]
+    },
+    {
+      "name": "Node.js",
+      "confidence": 0.85,
+      "sources": [
+        "csv"
+      ]
+    },
+    {
+      "name": "JavaScript",
+      "confidence": 0.8203,
+      "sources": [
+        "csv",
+        "github"
+      ]
+    },
+    {
+      "name": "Python",
+      "confidence": 0.8055,
+      "sources": [
+        "csv",
+        "github"
+      ]
+    },
+    {
+      "name": "TypeScript",
+      "confidence": 0.787,
+      "sources": [
+        "github"
+      ]
+    },
+    {
+      "name": "CSS",
+      "confidence": 0.7574,
+      "sources": [
+        "github"
+      ]
+    },
+    {
+      "name": "Jupyter",
+      "confidence": 0.7537,
+      "sources": [
+        "github"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "company": "xyz Corp",
+      "title": "Software Engineer",
+      "start": null,
+      "end": null,
+      "summary": null
+    }
+  ],
+  "education": [],
+  "provenance": [
+    {
+      "field": "full_name",
+      "source": "csv",
+      "method": "direct"
+    },
+    {
+      "field": "emails",
+      "source": "csv",
+      "method": "direct"
+    },
+    {
+      "field": "phones",
+      "source": "csv",
+      "method": "direct"
+    },
+    {
+      "field": "location",
+      "source": "csv",
+      "method": "direct"
+    },
+    {
+      "field": "links.linkedin",
+      "source": "csv",
+      "method": "direct"
+    },
+    {
+      "field": "links.github",
+      "source": "github",
+      "method": "api"
+    },
+    {
+      "field": "links.portfolio",
+      "source": "github",
+      "method": "api"
+    },
+    {
+      "field": "headline",
+      "source": "csv",
+      "method": "direct"
+    },
+    {
+      "field": "years_experience",
+      "source": "csv",
+      "method": "direct"
+    },
+    {
+      "field": "skills",
+      "source": "multi",
+      "method": "union+canonicalize"
+    },
+    {
+      "field": "experience",
+      "source": "csv",
+      "method": "direct"
+    }
+  ],
+  "overall_confidence": 0.8203
+}

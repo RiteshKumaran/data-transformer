@@ -1,0 +1,20 @@
+{
+  "full_name": "Ritesh Kumaran",
+  "primary_email": "riteshkumaran.dev@gmail.com",
+  "phone": "+916383458849",
+  "skill_names": [
+    "React",
+    "Node.js",
+    "JavaScript",
+    "Python",
+    "TypeScript",
+    "CSS",
+    "Jupyter"
+  ],
+  "github_url": "https://github.com/RiteshKumaran",
+  "linkedin_url": "https://linkedin.com/in/riteshkumaran",
+  "location_country": "IN",
+  "years_experience": 2.0,
+  "headline": "Software Engineer at xyz Corp",
+  "overall_confidence": 0.8203
+}

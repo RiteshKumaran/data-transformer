@@ -1,0 +1,3 @@
+name,email,phone,current_company,title,location,skills,linkedin_url,years_experience
+Ritesh Kumaran,riteshkumaran.dev@gmail.com,+91 63834 58849,xyz Corp,Software Engineer,"Chennai, India","javascript, react, nodejs, python",https://linkedin.com/in/riteshkumaran,2
+Jane Smith,jane.smith@example.com,9876000001,TechCorp,Data Scientist,"Mumbai, India","python, ml, tensorflow",,5
